@@ -1,0 +1,6 @@
+node_modules/
+*.log
+.env
+firebase-config.json
+sentiments.json
+.DS_Store
