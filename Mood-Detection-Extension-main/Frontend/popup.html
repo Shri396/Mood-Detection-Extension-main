@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentiment Analysis</title>
+    
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="glass-container" id="sentiment-display">
+        <header>
+            <div class="logo">
+                <span class="sparkle">✨</span>
+                <h2>Mood<span class="highlight">Detect</span></h2>
+            </div>
+            <p class="subtitle">Real-time sentiment intelligence</p>
+        </header>
+
+        <main>
+            <div class="chart-wrapper">
+                <canvas id="emotion-chart"></canvas>
+            </div>
+
+            <div id="sentiment-content" class="text-summary">
+                <div class="loader">Analyzing...</div>
+            </div>
+
+            <div class="actions">
+                <button id="save-sentiment" class="btn primary-btn">
+                    <span class="icon">💾</span> Save Sentiment
+                </button>
+                <button id="view-sentiments-btn" class="btn secondary-btn">
+                    <span class="icon">📜</span> View History
+                </button>
+            </div>
+
+            <div id="saved-sentiments" class="history-panel" style="display: none;">
+                <!-- History items will be injected here -->
+            </div>
+        </main>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
